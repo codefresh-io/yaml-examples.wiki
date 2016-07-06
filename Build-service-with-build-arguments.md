@@ -12,4 +12,4 @@ stepname:
 
 The field "build-arguments" is the same logic as  ARG in Dockerfile. [Description of ARG](https://docs.docker.com/engine/reference/builder/#/arg)  
 
-[Example codefresh.yml]()
+[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-3.yml)
