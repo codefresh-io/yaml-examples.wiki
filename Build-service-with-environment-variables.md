@@ -5,9 +5,9 @@ Body request:
 {
    ...
    "variables":{
-       "IMAGE":"image-name"
+       "IMAGE_NAME":"image-name"
    }
 }
 ``` 
 
-[Example codefresh.yml]()
+[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-2.yml)
