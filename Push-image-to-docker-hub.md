@@ -15,4 +15,4 @@ step-name:
     password:${{password}}
 ```
 
-[Example codefresh.yml]()
+[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-5.yml)
