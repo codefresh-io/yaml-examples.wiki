@@ -9,4 +9,4 @@ integration-tests:
     - bash-command
 ```
 
-[Example codefresh.yml]()
+[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-integration-test.yml)
