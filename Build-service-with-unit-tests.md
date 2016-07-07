@@ -3,7 +3,7 @@ Yml format
 unit-test-step:
   image: id-of-image
   working-directory: # Optional, by default root path
-  composition-file: # Optional or path/to/compose.yml
+  composition-file: # path/to/compose.yml - Not implemented yet.
   commands:
     - bash-command
 ```
