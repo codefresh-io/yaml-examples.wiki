@@ -7,4 +7,4 @@ step-name:
   description: # description
 ```
 
-[Example codefresh.yml]()
+[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-webhook.yml)
