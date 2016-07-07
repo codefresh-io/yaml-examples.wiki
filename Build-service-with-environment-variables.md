@@ -16,7 +16,7 @@ stepname:
   type: build
   description: Free text description
   dockerfile: path/to/Dockerfile
-  image-name: owner/new-image-name
+  image-name: owner/${{IMAGE_NAME}}
   tag: develop
   environment:
     - key=value
