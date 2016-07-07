@@ -1,3 +1,5 @@
+  Clones a git repository to the root of the shared file system. Cloning a repo named `repo` will result in a directory `/repo` on the shared file system. This directory will from that point onwards be accessible to all following steps.  
+
 Yml format
 ```yml
 clone-step-name:
