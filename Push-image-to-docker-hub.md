@@ -13,6 +13,7 @@ step-name:
   credentials: #Optional
     username:${{username}}
     password:${{password}}
+  fail-fast: false # default true
 ```
 
 [Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-5.yml)
