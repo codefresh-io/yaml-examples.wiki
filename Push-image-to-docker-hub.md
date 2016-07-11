@@ -11,8 +11,8 @@ step-name:
   tag: latest
   registry: #Optional
   credentials: #Optional
-    username:${{username}}
-    password:${{password}}
+    username: ${{username}}
+    password: ${{password}}
   fail-fast: false # default true
 ```
 
