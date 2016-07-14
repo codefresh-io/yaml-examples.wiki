@@ -3,3 +3,4 @@ Codefresh allows you to define your pipeline steps in a yml file. This file shal
 In order to use the codefresh yml file. In the pipeline settings check the yml file option
 
 
+[Codefresh documentation](https://codefresh.io/docs/documentation/)
