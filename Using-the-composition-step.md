@@ -20,3 +20,4 @@ Because the composition is run as means to execute finite commands, the user mus
 The `composition-variables` field acts in the exact manner that the composition variables work through the UI.
 
 [Codefresh.yml example](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-composition.yml)
+[cf-composition with name 'yaml-composition'](https://github.com/codefresh-io/yaml-examples/blob/master/yaml-composition.yml)
