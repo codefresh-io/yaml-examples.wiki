@@ -15,5 +15,4 @@ step-name:
     password: ${{password}}
   fail-fast: false # default true
 ```
-
-[Example codefresh.yml](https://github.com/codefresh-io/yaml-examples/blob/master/codefresh-build-5.yml)
+[Example codefresh.yml](https://github.com/nCodefresh/express-angular)
