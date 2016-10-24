@@ -14,3 +14,5 @@ step-name:
   composition-variables:
     - key=value
 ```
+
+[Example](https://github.com/codefresh-io/yaml-examples/blob/master/launch-composition.yml)
